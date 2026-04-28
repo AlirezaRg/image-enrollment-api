@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pillow
+pandas
+openpyxl
+python-multipart
